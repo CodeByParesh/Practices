@@ -8,3 +8,8 @@ h1
 {
     text-align: center;
 }
+#box
+{
+    color: blanchedalmond;
+    background-color: rgb(110, 42, 165);
+}
